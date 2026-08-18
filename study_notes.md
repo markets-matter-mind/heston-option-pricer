@@ -25,4 +25,4 @@ Put option: Gives the holder the right (but not the obligation) to **sell** the 
 
 $$d(ln S_t) = (\mu-\frac{1}{2}\sigma^2)dt+\sigma dW_t$$
 
-where $S_t$ is the stock price at time $t$, and $\sigma$ is the annualized standard deviation of the stock's log-returns, and scales the randomness driven by standard Brownian motion (Wiener process) $dW_t#.
+where $S_t$ is the stock price at time $t$, and $\sigma$ is the annualized standard deviation of the stock's log-returns, and scales the randomness driven by standard Brownian motion (Wiener process) $dW_t$.
