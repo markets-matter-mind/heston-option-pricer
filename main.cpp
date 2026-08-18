@@ -16,7 +16,7 @@ int main() {
 	    std::cout << "=========================================" << std::endl;
 	    std::cout << "Asset Price (SO): " << option.S0 << std::endl;
 	    std::cout << "Strike Price (K): " << option.K << std::endl;
-	    std::cout << "Initial Vol (sqrt(v0)): " << std::sqrt(heston.vo) * 100.0 << "%" << std::endl;
+	    std::cout << "Initial Vol (sqrt(v0)): " << std::sqrt(heston.v0) * 100.0 << "%" << std::endl;
 	    std::cout << "Parameters validated successfully." << std::endl;
 	} catch (const std::exception& e) {
 		std::cerr << "Initialization Error: " << e.what() << std::endl;
